@@ -14,7 +14,7 @@
         "start": "parcel serve --no-cache src/index.html"
     },
     "devDependencies": {
-        "@types/react": "19.3.0",
+        "@types/react": "19.3.3",
         "@types/react-dom": "19.3.0",
         "assert": "2.1.0",
         "buffer": "6.0.3",
